@@ -22,7 +22,7 @@ flowchart TD
     A([Start]) --> B[/Input num1/]
     B --> C[/Input num2/]
     C --> D[/Input num3/]
-    D --> E[average = (num1 + num2 + num3) / 3]
+    D --> E[average = num1 + num2 + num3 / 3]
     E --> F[/Display average/]
     F --> G([End])
 ```
